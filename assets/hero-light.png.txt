@@ -1,0 +1,4 @@
+Note: Please add hero-light.png image file here.
+This should be a subtle, elegant background image that complements the gold/champagne theme.
+Recommended: Abstract geometric patterns, soft gradients, or minimalist business-themed imagery.
+Size: 1920x1080px or higher for optimal display.

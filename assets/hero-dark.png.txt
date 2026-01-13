@@ -1,0 +1,4 @@
+Note: Please add hero-dark.png image file here.
+This should be a subtle, elegant background image for dark mode.
+Use darker tones with gold/champagne accents.
+Size: 1920x1080px or higher for optimal display.

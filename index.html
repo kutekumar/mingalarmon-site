@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mingalar Mon | Smart Technology for Local Business Excellence in Myanmar</title>
+    <meta name="description" content="Mingalar Mon - Leading technology company in Myanmar building centralized marketplace platforms (Royal Plate, GEMS LINK, Fashion Hub) to empower local businesses with affordable, high-impact digital solutions. Transforming restaurants, jewelry, and fashion industries.">
+    <meta name="author" content="Mingalar Mon">
+    <meta name="keywords" content="Mingalar Mon, Mingalarmon, Myanmar technology company, marketplace platform Myanmar, Royal Plate restaurant booking, GEMS LINK jewelry marketplace, Fashion Hub Myanmar, local business solutions, digital transformation Myanmar, restaurant pre-order system, table booking Myanmar, luxury marketplace, e-commerce Myanmar, business technology solutions, Yangon tech company, MICT Park, centralized marketplace, low-cost technology, high-impact solutions">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="rating" content="general">
+    <meta name="target" content="all">
+    <meta name="HandheldFriendly" content="True">
+    <meta name="MobileOptimized" content="320">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Geo Tags -->
+    <meta name="geo.region" content="MM-RGN">
+    <meta name="geo.placename" content="Yangon">
+    <meta name="geo.position" content="16.8397;96.0997">
+    <meta name="ICBM" content="16.8397, 96.0997">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Mingalar Mon | Smart Technology for Local Business Excellence in Myanmar">
+    <meta property="og:description" content="Leading Myanmar technology company building Royal Plate (restaurant booking), GEMS LINK (jewelry marketplace), and Fashion Hub. Empowering local businesses with affordable, high-impact digital solutions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mingalarmon.com">
+    <meta property="og:site_name" content="Mingalar Mon">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="https://mingalarmon.com/assets/logo_light.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Mingalar Mon Logo - Technology for Local Excellence">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mingalar Mon | Smart Technology for Local Business Excellence">
+    <meta name="twitter:description" content="Leading Myanmar technology company building Royal Plate, GEMS LINK, and Fashion Hub marketplaces.">
+    <meta name="twitter:image" content="https://mingalarmon.com/assets/logo_light.png">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Mingalar Mon",
+      "alternateName": "Mingalarmon",
+      "url": "https://mingalarmon.com",
+      "logo": "https://mingalarmon.com/assets/logo_light.png",
+      "description": "Leading Myanmar technology company building centralized marketplace platforms to empower local businesses",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Building 18, Level 5, MICT Park, Hlaing Township",
+        "addressLocality": "Yangon",
+        "addressCountry": "MM"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+95-9761769097",
+        "contactType": "Customer Service",
+        "availableLanguage": ["English", "Burmese"]
+      },
+      "sameAs": [],
+      "founder": {
+        "@type": "Person",
+        "name": "Mingalar Mon Team"
+      },
+      "foundingDate": "2024",
+      "slogan": "Building smart, human-friendly technology for local businesses"
+    }
+    </script>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/logo_light.png">
+    
+    <!-- Montserrat Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Particles.js for Hero Section -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-background text-foreground">
+    
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-500 py-6">
+        <div class="container mx-auto px-6 flex items-center justify-between">
+            <a href="#home" class="flex items-center gap-3">
+                <img src="assets/top_logo_light.png" alt="Mingalar Mon" class="h-10 w-auto logo-light">
+                <img src="assets/top_logo_dark.png" alt="Mingalar Mon" class="h-10 w-auto logo-dark hidden">
+                <span class="hidden sm:block text-xl font-light tracking-wider uppercase logo-text">Mingalar Mon</span>
+            </a>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#home" class="nav-link text-sm font-medium">Home</a>
+                <a href="#about" class="nav-link text-sm font-medium">About</a>
+                <a href="#products" class="nav-link text-sm font-medium">Products</a>
+                <a href="#vip-waitlist" class="nav-link text-sm font-medium">VIP Waitlist</a>
+                <a href="#future" class="nav-link text-sm font-medium">Future</a>
+                <a href="#contact" class="nav-link text-sm font-medium">Contact</a>
+                <button id="theme-toggle" class="p-2 rounded-full glass-panel-light hover:bg-card/50 transition-all duration-300">
+                    <i data-lucide="moon" class="w-5 h-5 text-primary theme-icon-dark"></i>
+                    <i data-lucide="sun" class="w-5 h-5 text-primary theme-icon-light hidden"></i>
+                </button>
+                <a href="#collaborate" class="px-6 py-2.5 rounded-full gradient-gold text-white font-medium text-sm hover:opacity-90 transition-opacity">
+                    Collaborate
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="flex items-center gap-3 md:hidden">
+                <button id="theme-toggle-mobile" class="p-2 rounded-full glass-panel-light">
+                    <i data-lucide="moon" class="w-5 h-5 text-primary theme-icon-dark"></i>
+                    <i data-lucide="sun" class="w-5 h-5 text-primary theme-icon-light hidden"></i>
+                </button>
+                <button id="mobile-menu-btn" class="text-foreground p-2">
+                    <i data-lucide="menu" class="w-6 h-6 menu-icon"></i>
+                    <i data-lucide="x" class="w-6 h-6 close-icon hidden"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden absolute top-full left-0 right-0 glass-panel opacity-0 invisible transition-all duration-300">
+            <div class="container mx-auto px-6 py-6 flex flex-col gap-4">
+                <a href="#home" class="mobile-nav-link py-2">Home</a>
+                <a href="#about" class="mobile-nav-link py-2">About</a>
+                <a href="#products" class="mobile-nav-link py-2">Products</a>
+                <a href="#vip-waitlist" class="mobile-nav-link py-2">VIP Waitlist</a>
+                <a href="#future" class="mobile-nav-link py-2">Future</a>
+                <a href="#contact" class="mobile-nav-link py-2">Contact</a>
+                <a href="#collaborate" class="px-6 py-3 rounded-full gradient-gold text-white font-medium text-center mt-2">
+                    Collaborate
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section relative min-h-screen flex items-center justify-center overflow-hidden">
+        <!-- Hero Background Image with Gradient Overlay -->
+        <div class="absolute inset-0 hero-bg-image"></div>
+        <div class="absolute inset-0 hero-bg-gradient"></div>
+        
+        <!-- Particles Container -->
+        <div id="particles-js" class="absolute inset-0"></div>
+        
+        <!-- Abstract shapes background -->
+        <svg class="absolute inset-0 w-full h-full opacity-20 dark:opacity-10" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+            <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="hsl(42, 65%, 55%)" stop-opacity="0.4" />
+                    <stop offset="100%" stop-color="hsl(40, 35%, 65%)" stop-opacity="0.1" />
+                </linearGradient>
+                <linearGradient id="grad2" x1="100%" y1="0%" x2="0%" y2="100%">
+                    <stop offset="0%" stop-color="hsl(220, 30%, 25%)" stop-opacity="0.3" />
+                    <stop offset="100%" stop-color="hsl(42, 65%, 45%)" stop-opacity="0.1" />
+                </linearGradient>
+            </defs>
+            <ellipse cx="200" cy="150" rx="350" ry="250" fill="url(#grad1)" class="animate-pulse-glow" />
+            <ellipse cx="1200" cy="700" rx="400" ry="300" fill="url(#grad2)" class="animate-pulse-glow" style="animation-delay: 2s" />
+            <ellipse cx="700" cy="400" rx="250" ry="200" fill="url(#grad1)" class="animate-pulse-glow" style="animation-delay: 4s" />
+        </svg>
+
+        <!-- Gradient Orbs -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-gold/15 dark:bg-gold/20 rounded-full blur-3xl animate-pulse-glow"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-80 h-80 bg-primary/10 dark:bg-primary/15 rounded-full blur-3xl animate-pulse-glow" style="animation-delay: 2s"></div>
+        
+        <!-- Floating Geometric Elements -->
+        <div class="absolute top-20 left-[10%] w-32 h-32 border border-primary/30 dark:border-primary/20 rounded-2xl rotate-12 animate-float opacity-40"></div>
+        <div class="absolute top-40 right-[15%] w-24 h-24 border border-primary/25 dark:border-primary/15 rounded-full animate-float-delayed opacity-30"></div>
+
+        <!-- Grid Overlay -->
+        <div class="absolute inset-0 grid-overlay"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 container mx-auto px-6 text-center hero-content">
+            <!-- Logo -->
+            <div class="flex justify-center mb-8">
+                <div class="relative">
+                    <div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full scale-150"></div>
+                    <img src="assets/logo_light.png" alt="Mingalar Mon" class="relative w-32 h-32 md:w-40 md:h-40 object-contain glow-gold logo-light">
+                    <img src="assets/logo_dark.png" alt="Mingalar Mon" class="relative w-32 h-32 md:w-40 md:h-40 object-contain glow-gold logo-dark hidden">
+                </div>
+            </div>
+
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel-light mb-8 gradient-border">
+                <i data-lucide="sparkles" class="w-4 h-4 text-primary"></i>
+                <span class="text-sm">Technology for Local Excellence</span>
+            </div>
+
+            <!-- Headline with Animation -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight hero-title">
+                <span class="text-foreground hero-text-line-1">Building Smart,</span><br>
+                <span class="gradient-text-gold text-glow hero-text-line-2">Human-Friendly</span><br>
+                <span class="text-foreground hero-text-line-3">Technology</span>
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-10 leading-relaxed">
+                Empowering local businesses to reach peak accessibility and productivity through
+                centralized marketplace platforms and innovative digital solutions.
+            </p>
+
+            <!-- CTA Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#products" class="px-8 py-4 rounded-full gradient-gold text-white font-semibold text-lg hover:opacity-90 transition-all hover:scale-105 glow-gold">
+                    Explore Our Platforms
+                </a>
+                <a href="#about" class="px-8 py-4 rounded-full glass-panel-light font-medium text-lg hover:bg-card/50 transition-all gradient-border">
+                    Learn More
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+            <a href="#about" class="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+                <span class="text-xs uppercase tracking-widest">Scroll</span>
+                <i data-lucide="arrow-down" class="w-5 h-5"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-about relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center mb-20 scroll-animate">
+                <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Who We Are</span>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    <span class="text-foreground">Pioneering</span> <span class="gradient-text-gold">Digital Excellence</span>
+                </h2>
+                <p class="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed">
+                    Mingalar Mon is a technology-driven brand dedicated to promoting and empowering local businesses.
+                    We build centralized marketplace applications that enable businesses to showcase their services,
+                    connect with customers effortlessly, and operate with unprecedented efficiency.
+                </p>
+            </div>
+
+            <!-- Feature Cards -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 scroll-animate">
+                <div class="feature-card group relative glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="building-2" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Centralized Marketplaces</h3>
+                    <p class="text-muted-foreground leading-relaxed">Building unified platforms where businesses can showcase their services and reach customers effortlessly.</p>
+                </div>
+                
+                <div class="feature-card group relative glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="users" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Customer Connectivity</h3>
+                    <p class="text-muted-foreground leading-relaxed">Bridging the gap between local businesses and their potential customers through seamless digital experiences.</p>
+                </div>
+                
+                <div class="feature-card group relative glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="zap" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Operational Efficiency</h3>
+                    <p class="text-muted-foreground leading-relaxed">Streamlining business operations with smart technology solutions that save time and reduce costs.</p>
+                </div>
+                
+                <div class="feature-card group relative glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-500">
+                        <i data-lucide="globe" class="w-7 h-7 text-white"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Digital Presence</h3>
+                    <p class="text-muted-foreground leading-relaxed">Elevating local businesses to compete confidently in the modern digital marketplace.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Vision Section -->
+    <section id="mission-vision" class="section-mission relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-20 right-10 w-72 h-72 bg-primary/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-10 w-64 h-64 bg-champagne/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-12">
+                <!-- Mission Card -->
+                <div class="mission-card relative group scroll-animate-left">
+                    <div class="absolute inset-0 bg-gradient-to-br from-primary/20 to-transparent rounded-3xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50"></div>
+                    <div class="relative glass-panel p-10 md:p-12 rounded-3xl h-full gradient-border">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-16 h-16 rounded-2xl gradient-gold flex items-center justify-center">
+                                <i data-lucide="target" class="w-8 h-8 text-white"></i>
+                            </div>
+                            <div>
+                                <span class="text-primary text-xs uppercase tracking-[0.2em] font-medium">Our Purpose</span>
+                                <h3 class="text-3xl font-bold">Mission</h3>
+                            </div>
+                        </div>
+                        <p class="text-lg leading-relaxed mb-6">
+                            To empower local businesses using cutting-edge technology solutions that deliver
+                            <span class="text-primary font-semibold"> low cost</span> but
+                            <span class="text-primary font-semibold"> high-impact</span> results.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Innovation</span>
+                            <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Accessibility</span>
+                            <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Empowerment</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision Card -->
+                <div class="vision-card relative group scroll-animate-right">
+                    <div class="absolute inset-0 bg-gradient-to-br from-champagne/20 to-transparent rounded-3xl blur-xl group-hover:blur-2xl transition-all duration-500 opacity-50"></div>
+                    <div class="relative glass-panel p-10 md:p-12 rounded-3xl h-full gradient-border">
+                        <div class="flex items-center gap-4 mb-8">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-champagne to-gold-light flex items-center justify-center">
+                                <i data-lucide="eye" class="w-8 h-8 text-white"></i>
+                            </div>
+                            <div>
+                                <span class="text-champagne text-xs uppercase tracking-[0.2em] font-medium">Our Dream</span>
+                                <h3 class="text-3xl font-bold">Vision</h3>
+                            </div>
+                        </div>
+                        <p class="text-lg leading-relaxed mb-6">
+                            To create a connected digital ecosystem where businesses feel
+                            <span class="text-champagne font-semibold"> confident</span>,
+                            <span class="text-champagne font-semibold"> premium</span>, and
+                            <span class="text-champagne font-semibold"> competitive</span> in the modern marketplace.
+                        </p>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Premium Experience</span>
+                            <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Digital Ecosystem</span>
+                            <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Global Standards</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Values -->
+            <div class="mt-20 text-center scroll-animate">
+                <h3 class="text-2xl md:text-3xl font-bold mb-12">
+                    Built on <span class="gradient-text-gold">Strong Values</span>
+                </h3>
+                <div class="flex flex-wrap justify-center gap-8">
+                    <div class="flex flex-col items-center gap-3 group value-item">
+                        <div class="w-20 h-20 rounded-2xl glass-panel-light flex items-center justify-center group-hover:bg-primary/10 transition-colors duration-300 gradient-border">
+                            <i data-lucide="sparkles" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <span class="font-medium">Excellence</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 group value-item">
+                        <div class="w-20 h-20 rounded-2xl glass-panel-light flex items-center justify-center group-hover:bg-primary/10 transition-colors duration-300 gradient-border">
+                            <i data-lucide="trending-up" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <span class="font-medium">Growth</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 group value-item">
+                        <div class="w-20 h-20 rounded-2xl glass-panel-light flex items-center justify-center group-hover:bg-primary/10 transition-colors duration-300 gradient-border">
+                            <i data-lucide="target" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <span class="font-medium">Precision</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-3 group value-item">
+                        <div class="w-20 h-20 rounded-2xl glass-panel-light flex items-center justify-center group-hover:bg-primary/10 transition-colors duration-300 gradient-border">
+                            <i data-lucide="eye" class="w-8 h-8 text-primary"></i>
+                        </div>
+                        <span class="font-medium">Vision</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section-products relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+        <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <!-- Section Header -->
+            <div class="text-center mb-20 scroll-animate">
+                <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Our Platforms</span>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    <span class="text-foreground">Products &</span> <span class="gradient-text-gold">Platforms</span>
+                </h2>
+                <p class="text-muted-foreground text-lg max-w-2xl mx-auto">
+                    Innovative solutions designed to transform how local businesses operate and connect with their customers.
+                </p>
+            </div>
+
+            <!-- Royal Plate -->
+            <div class="product-card relative mb-16 scroll-animate-scale">
+                <div class="glass-panel rounded-3xl p-8 md:p-12 lg:p-16 gradient-border">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <div class="flex items-center gap-4 mb-6">
+                                <div class="relative">
+                                    <div class="absolute inset-0 bg-primary/30 blur-xl rounded-full"></div>
+                                    <img src="assets/royal-plate-logo.png" alt="Royal Plate" class="relative w-20 h-20 object-contain rounded-2xl">
+                                </div>
+                                <div>
+                                    <span class="text-primary text-xs uppercase tracking-[0.2em] font-medium flex items-center gap-2">
+                                        <i data-lucide="star" class="w-3 h-3 fill-primary"></i> In Production
+                                    </span>
+                                    <h3 class="text-3xl md:text-4xl font-bold">Royal Plate</h3>
+                                </div>
+                            </div>
+                            <p class="text-lg leading-relaxed mb-8">
+                                A <span class="text-primary font-semibold">smart dining solution</span> revolutionizing
+                                the restaurant industry. Royal Plate enables customers to discover restaurants, browse menus,
+                                book tables, pre-order meals, and prepay before arrival — while helping restaurants reduce
+                                waiting times and deliver exceptional service efficiency.
+                            </p>
+                            <div class="flex flex-wrap gap-6 mb-8">
+                                <div class="text-center">
+                                    <p class="text-primary text-xl font-bold">Coming Soon</p>
+                                    <p class="text-muted-foreground text-sm">Restaurants</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-primary text-xl font-bold">Mobile App</p>
+                                    <p class="text-muted-foreground text-sm">Platform</p>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-primary text-xl font-bold">Myanmar</p>
+                                    <p class="text-muted-foreground text-sm">Focus</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="map-pin" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">Discover Restaurants</h4>
+                                <p class="text-muted-foreground text-xs">Find the best dining spots near you</p>
+                            </div>
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="utensils" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">View Menus</h4>
+                                <p class="text-muted-foreground text-xs">Browse complete menus with prices</p>
+                            </div>
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="calendar-check" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">Book Tables</h4>
+                                <p class="text-muted-foreground text-xs">Reserve your seat in advance</p>
+                            </div>
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="chef-hat" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">Pre-order Food</h4>
+                                <p class="text-muted-foreground text-xs">Order before you arrive</p>
+                            </div>
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="credit-card" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">Prepay & Skip Queues</h4>
+                                <p class="text-muted-foreground text-xs">Pay ahead and save time</p>
+                            </div>
+                            <div class="glass-panel-light p-5 rounded-xl hover:bg-card/60 transition-all">
+                                <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center mb-3">
+                                    <i data-lucide="clock" class="w-5 h-5 text-primary"></i>
+                                </div>
+                                <h4 class="font-semibold text-sm mb-1">Reduce Wait Time</h4>
+                                <p class="text-muted-foreground text-xs">Efficient service for everyone</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GEMS LINK -->
+            <div class="product-card scroll-animate-scale mb-16">
+                <div class="glass-panel rounded-3xl p-8 md:p-12 gradient-border">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <div class="order-2 lg:order-1">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-champagne/20 to-gold/20 flex items-center justify-center mb-6">
+                                <span class="text-3xl">💎</span>
+                            </div>
+                            <span class="text-champagne text-xs uppercase tracking-[0.2em] font-medium mb-2 block">Coming Soon</span>
+                            <h3 class="text-3xl md:text-4xl font-bold mb-6">GEMS LINK</h3>
+                            <p class="text-lg leading-relaxed mb-8">
+                                A <span class="text-champagne font-semibold">luxury marketplace</span> for gems and jewelry
+                                where business owners can elegantly list their precious products and connect with potential
+                                buyers in a premium, trustworthy environment.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Luxury Marketplace</span>
+                                <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Verified Sellers</span>
+                                <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Premium Experience</span>
+                                <span class="px-4 py-2 rounded-full bg-champagne/10 text-champagne text-sm font-medium">Secure Transactions</span>
+                            </div>
+                        </div>
+                        <div class="order-1 lg:order-2 flex justify-center">
+                            <div class="relative w-64 h-64">
+                                <div class="absolute inset-0 bg-gradient-to-br from-champagne/30 to-gold/10 rounded-3xl blur-2xl animate-pulse-glow"></div>
+                                <div class="relative w-full h-full glass-panel-light rounded-3xl flex items-center justify-center gradient-border">
+                                    <div class="text-center">
+                                        <span class="text-6xl mb-4 block">💎</span>
+                                        <span class="text-champagne text-xl font-semibold">GEMS LINK</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fashion Hub -->
+            <div class="product-card scroll-animate-scale">
+                <div class="glass-panel rounded-3xl p-8 md:p-12 gradient-border">
+                    <div class="grid lg:grid-cols-2 gap-12 items-center">
+                        <div class="order-2 lg:order-1">
+                            <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-primary/10 flex items-center justify-center mb-6">
+                                <span class="text-3xl">👗</span>
+                            </div>
+                            <span class="text-primary text-xs uppercase tracking-[0.2em] font-medium mb-2 block">Coming Soon</span>
+                            <h3 class="text-3xl md:text-4xl font-bold mb-6">Fashion Hub</h3>
+                            <p class="text-lg leading-relaxed mb-8">
+                                A <span class="text-primary font-semibold">fashion e‑commerce marketplace</span> where local and global
+                                brands can showcase their collections, promote their brand, and sell directly on our platform.
+                            </p>
+                            <div class="flex flex-wrap gap-3">
+                                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Fashion Marketplace</span>
+                                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Brands & Designers</span>
+                                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Global & Local</span>
+                                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Promote & Sell</span>
+                                <span class="px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium">Secure Payments</span>
+                            </div>
+                        </div>
+                        <div class="order-1 lg:order-2 flex justify-center">
+                            <div class="relative w-64 h-64">
+                                <div class="absolute inset-0 bg-gradient-to-br from-primary/30 to-primary/10 rounded-3xl blur-2xl animate-pulse-glow"></div>
+                                <div class="relative w-full h-full glass-panel-light rounded-3xl flex items-center justify-center gradient-border">
+                                    <div class="text-center">
+                                        <span class="text-6xl mb-4 block">👗</span>
+                                        <span class="text-primary text-xl font-semibold">Fashion Hub</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIP Waitlist Section (NEW) -->
+    <section id="vip-waitlist" class="section-vip relative py-20 overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-background via-primary/5 to-background dark:from-charcoal dark:via-primary/10 dark:to-charcoal"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+        
+        <!-- Decorative Elements -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl"></div>
+        
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center scroll-animate">
+                <!-- Crown Icon -->
+                <div class="inline-flex items-center justify-center w-24 h-24 rounded-full gradient-gold mb-8 glow-gold">
+                    <i data-lucide="crown" class="w-12 h-12 text-white"></i>
+                </div>
+
+                <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Exclusive Access</span>
+
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
+                    <span class="text-foreground">Join Our</span><br>
+                    <span class="gradient-text-gold text-glow">VIP Waitlist</span>
+                </h2>
+
+                <p class="text-lg leading-relaxed mb-12 max-w-2xl mx-auto">
+                    Be among the first to experience our revolutionary platforms. VIP members get early access,
+                    exclusive benefits, and premium features before anyone else.
+                </p>
+
+                <!-- VIP Form -->
+                <div class="glass-panel p-8 md:p-12 rounded-3xl gradient-border max-w-2xl mx-auto">
+                    <h3 class="text-2xl font-semibold mb-2">Get Early Access</h3>
+                    <p class="text-muted-foreground mb-8">Enter your email to join our exclusive VIP waitlist</p>
+
+                    <form id="vip-form" class="space-y-5">
+                        <div class="relative">
+                            <i data-lucide="user" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground icon-user"></i>
+                            <input
+                                type="text"
+                                id="vip-name"
+                                name="name"
+                                placeholder="Full Name"
+                                required
+                                class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all"
+                            >
+                        </div>
+
+                        <div class="relative">
+                            <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground icon-mail"></i>
+                            <input
+                                type="email"
+                                id="vip-email"
+                                name="email"
+                                placeholder="Email Address"
+                                required
+                                class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all"
+                            >
+                        </div>
+
+                        <div class="relative">
+                            <i data-lucide="tag" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground icon-tag"></i>
+                            <select
+                                id="vip-interest"
+                                name="interest"
+                                required
+                                class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all appearance-none cursor-pointer"
+                            >
+                                <option value="">Select Your Interest</option>
+                                <option value="royal-plate">Royal Plate - Dining</option>
+                                <option value="gems-link">GEMS LINK - Jewelry</option>
+                                <option value="fashion-hub">Fashion Hub - Fashion</option>
+                                <option value="all">All Platforms</option>
+                            </select>
+                        </div>
+
+                        <button
+                            type="submit"
+                            id="vip-submit-btn"
+                            class="w-full py-4 rounded-xl gradient-gold text-white font-semibold text-lg hover:opacity-90 transition-all flex items-center justify-center gap-2 glow-gold"
+                        >
+                            <i data-lucide="send" class="w-5 h-5 icon-send"></i>
+                            <span>Join VIP Waitlist</span>
+                        </button>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="vip-success" class="hidden mt-6 p-4 bg-primary/10 border border-primary/20 rounded-xl">
+                        <div class="flex items-center gap-3 text-primary">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                            <p class="font-medium">Successfully joined! Check your email for confirmation.</p>
+                        </div>
+                    </div>
+
+                    <!-- Error Message -->
+                    <div id="vip-error" class="hidden mt-6 p-4 bg-red-500/10 border border-red-500/20 rounded-xl">
+                        <div class="flex items-center gap-3 text-red-500">
+                            <i data-lucide="alert-circle" class="w-6 h-6"></i>
+                            <p class="font-medium" id="vip-error-text">Something went wrong. Please try again.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Benefits -->
+                <div class="grid md:grid-cols-3 gap-6 mt-16">
+                    <div class="glass-panel-light p-6 rounded-xl gradient-border">
+                        <i data-lucide="zap" class="w-12 h-12 text-primary mx-auto mb-4"></i>
+                        <h4 class="font-semibold mb-2">Early Access</h4>
+                        <p class="text-sm text-muted-foreground">Be the first to try our platforms</p>
+                    </div>
+                    <div class="glass-panel-light p-6 rounded-xl gradient-border">
+                        <i data-lucide="gift" class="w-12 h-12 text-primary mx-auto mb-4"></i>
+                        <h4 class="font-semibold mb-2">Exclusive Benefits</h4>
+                        <p class="text-sm text-muted-foreground">Special offers and premium features</p>
+                    </div>
+                    <div class="glass-panel-light p-6 rounded-xl gradient-border">
+                        <i data-lucide="star" class="w-12 h-12 text-primary mx-auto mb-4"></i>
+                        <h4 class="font-semibold mb-2">VIP Support</h4>
+                        <p class="text-sm text-muted-foreground">Priority customer service</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Future Section -->
+    <section id="future" class="section-future relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="text-center mb-20 scroll-animate">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel-light mb-6 gradient-border">
+                    <i data-lucide="rocket" class="w-4 h-4 text-primary"></i>
+                    <span class="text-sm">The Road Ahead</span>
+                </div>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    <span class="text-foreground">Future</span> <span class="gradient-text-gold">Expansion</span>
+                </h2>
+                <p class="text-muted-foreground text-lg max-w-2xl mx-auto">
+                    Our vision extends beyond dining. We're building a comprehensive ecosystem of marketplaces
+                    to empower businesses across multiple industries.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto scroll-animate">
+                <div class="group glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
+                                <i data-lucide="home" class="w-7 h-7 text-primary"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Real Estate</h3>
+                            <p class="text-muted-foreground leading-relaxed">Premium property marketplace connecting buyers, sellers, and agents in a seamless digital experience.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
+                                <i data-lucide="car" class="w-7 h-7 text-primary"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Automobiles</h3>
+                            <p class="text-muted-foreground leading-relaxed">Comprehensive vehicle marketplace for new and pre-owned cars, motorcycles, and commercial vehicles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
+                                <i data-lucide="gem" class="w-7 h-7 text-primary"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Luxury Goods</h3>
+                            <p class="text-muted-foreground leading-relaxed">Exclusive marketplace for high-end products, designer items, and collectibles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group glass-panel p-8 rounded-2xl hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="flex gap-6">
+                        <div class="flex-shrink-0">
+                            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center group-hover:scale-110 transition-transform duration-500">
+                                <i data-lucide="building" class="w-7 h-7 text-primary"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-semibold mb-2">Business Services</h3>
+                            <p class="text-muted-foreground leading-relaxed">B2B platform connecting businesses with professional services and solutions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-20 text-center scroll-animate">
+                <div class="inline-flex items-center gap-4 px-8 py-4 rounded-full glass-panel gradient-border">
+                    <span class="font-medium">And many more industries to come...</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="section-media relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+        <div class="absolute top-1/3 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <!-- Left Content -->
+                <div class="scroll-animate-left">
+                    <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Coming Soon</span>
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                        <span class="text-foreground">Media &</span> <span class="gradient-text-gold">Brand Support</span>
+                    </h2>
+                    <p class="text-muted-foreground text-lg leading-relaxed mb-8">
+                        Migalar Mon is expanding beyond marketplace platforms. Our future media channel will offer
+                        comprehensive media promotion services, helping businesses create stunning visual content
+                        and impactful marketing campaigns that resonate with their target audience.
+                    </p>
+
+                    <div class="glass-panel p-6 rounded-2xl gradient-border">
+                        <h3 class="text-xl font-semibold mb-4">Our Promise</h3>
+                        <p class="leading-relaxed">
+                            Every business deserves to be seen. We're building a media ecosystem that makes
+                            <span class="text-primary font-semibold"> professional-grade marketing</span> accessible
+                            to businesses of all sizes.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right - Services Grid -->
+                <div class="grid grid-cols-2 gap-4 scroll-animate-right">
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="megaphone" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Media Promotion</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">Strategic marketing campaigns to amplify your brand presence and reach wider audiences.</p>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="camera" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Product Photography</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">Professional product shots that showcase your offerings in their best light.</p>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="calendar" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Event Photography</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">Capturing memorable moments from corporate events, launches, and celebrations.</p>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="video" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Videography</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">Cinematic video production for commercials, testimonials, and brand stories.</p>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="image" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Campaign Creation</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">End-to-end campaign design and execution for maximum impact.</p>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-xl hover:bg-card/60 transition-all duration-300 gradient-border">
+                        <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mb-4">
+                            <i data-lucide="sparkles" class="w-6 h-6 text-primary"></i>
+                        </div>
+                        <h4 class="font-semibold mb-2">Brand Strategy</h4>
+                        <p class="text-muted-foreground text-sm leading-relaxed">Comprehensive branding solutions to establish your unique market identity.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="section-philosophy relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-primary/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center scroll-animate">
+                <div class="inline-flex items-center justify-center w-24 h-24 rounded-full gradient-gold mb-8 glow-gold">
+                    <i data-lucide="crown" class="w-12 h-12 text-white"></i>
+                </div>
+
+                <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Brand Philosophy</span>
+
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-8">
+                    <span class="text-foreground">Making You Feel</span><br>
+                    <span class="gradient-text-gold text-glow">Luxurious, Confident & Grand</span>
+                </h2>
+
+                <p class="text-xl leading-relaxed mb-12">
+                    At Mingalar Mon, we believe every business deserves to feel premium. Our commitment is to
+                    provide solutions that elevate your brand, inspire confidence in your customers, and
+                    position your business as a leader in your industry.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 mt-16 max-w-4xl mx-auto scroll-animate">
+                <div class="glass-panel p-8 rounded-2xl h-full hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="star" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Luxurious Experience</h3>
+                    <p class="text-muted-foreground leading-relaxed">Premium solutions that reflect the quality and sophistication your business represents.</p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl h-full hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="shield" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Unwavering Confidence</h3>
+                    <p class="text-muted-foreground leading-relaxed">Reliable technology that lets you focus on what matters most — growing your business.</p>
+                </div>
+
+                <div class="glass-panel p-8 rounded-2xl h-full hover:bg-card/80 transition-all duration-500 gradient-border">
+                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-primary/20 to-transparent flex items-center justify-center mx-auto mb-6">
+                        <i data-lucide="award" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Grand Vision</h3>
+                    <p class="text-muted-foreground leading-relaxed">Ambitious goals paired with practical execution to achieve extraordinary results.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collaborate Section -->
+    <section id="collaborate" class="section-collaborate relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+        <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-primary/10 rounded-full blur-3xl"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="grid lg:grid-cols-2 gap-16 items-start">
+                <div class="scroll-animate-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass-panel-light mb-6 gradient-border">
+                        <i data-lucide="handshake" class="w-4 h-4 text-primary"></i>
+                        <span class="text-sm">Partnership Opportunities</span>
+                    </div>
+
+                    <h2 class="text-4xl md:text-5xl font-bold mb-6">
+                        <span class="text-foreground">Collaborate</span> <span class="gradient-text-gold">With Us</span>
+                    </h2>
+
+                    <p class="text-muted-foreground text-lg leading-relaxed mb-8">
+                        Are you an entrepreneur, startup founder, or business owner with a vision? Mingalar Mon is
+                        actively seeking collaborations and partnerships with innovative minds who share our passion
+                        for empowering local businesses through technology.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="glass-panel-light p-5 rounded-xl gradient-border">
+                            <h4 class="font-semibold mb-2">Entrepreneurs & Startups</h4>
+                            <p class="text-muted-foreground text-sm">Have a marketplace idea? Let's discuss how we can bring it to life together.</p>
+                        </div>
+                        <div class="glass-panel-light p-5 rounded-xl gradient-border">
+                            <h4 class="font-semibold mb-2">Business Owners</h4>
+                            <p class="text-muted-foreground text-sm">Looking to digitize your business? We'll help you reach more customers.</p>
+                        </div>
+                        <div class="glass-panel-light p-5 rounded-xl gradient-border">
+                            <h4 class="font-semibold mb-2">Investors</h4>
+                            <p class="text-muted-foreground text-sm">Interested in our vision? Schedule a meeting to learn about investment opportunities.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-panel p-8 md:p-10 rounded-3xl gradient-border scroll-animate-right">
+                    <h3 class="text-2xl font-semibold mb-2">Request a Consultation</h3>
+                    <p class="text-muted-foreground mb-8">Fill out the form below and we'll get back to you within 24-48 hours.</p>
+
+                    <form id="collaborate-form" class="space-y-5">
+                        <div class="grid md:grid-cols-2 gap-5">
+                            <div class="relative">
+                                <i data-lucide="user" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground collab-icon-user"></i>
+                                <input type="text" name="name" placeholder="Full Name" required
+                                    class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all">
+                            </div>
+                            <div class="relative">
+                                <i data-lucide="mail" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground collab-icon-mail"></i>
+                                <input type="email" name="email" placeholder="Email Address" required
+                                    class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all">
+                            </div>
+                        </div>
+                        <div class="grid md:grid-cols-2 gap-5">
+                            <div class="relative">
+                                <i data-lucide="phone" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground collab-icon-phone"></i>
+                                <input type="tel" name="phone" placeholder="Phone Number"
+                                    class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all">
+                            </div>
+                            <div class="relative">
+                                <i data-lucide="building-2" class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-muted-foreground collab-icon-building"></i>
+                                <input type="text" name="company" placeholder="Company / Idea Name"
+                                    class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all">
+                            </div>
+                        </div>
+                        <div class="relative">
+                            <i data-lucide="message-square" class="absolute left-4 top-4 w-5 h-5 text-muted-foreground collab-icon-message"></i>
+                            <textarea name="message" placeholder="Tell us about your idea or business..." rows="4" required
+                                class="w-full pl-12 pr-4 py-4 bg-secondary/50 border border-border/50 rounded-xl text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary/50 focus:ring-1 focus:ring-primary/20 transition-all resize-none"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full py-4 rounded-xl gradient-gold text-white font-semibold text-lg hover:opacity-90 transition-all flex items-center justify-center gap-2 glow-gold">
+                            <i data-lucide="send" class="w-5 h-5 collab-icon-send"></i>
+                            <span>Request Consultation</span>
+                        </button>
+                    </form>
+
+                    <div id="collaborate-success" class="hidden mt-6 p-4 bg-primary/10 border border-primary/20 rounded-xl">
+                        <div class="flex items-center gap-3 text-primary">
+                            <i data-lucide="check-circle" class="w-6 h-6"></i>
+                            <p class="font-medium">Request submitted! We'll contact you soon.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-contact relative py-20 overflow-hidden">
+        <div class="absolute inset-0 section-bg"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="text-center mb-16 scroll-animate">
+                <span class="text-primary text-sm uppercase tracking-[0.3em] font-medium mb-4 block">Get In Touch</span>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+                    <span class="text-foreground">Contact &</span> <span class="gradient-text-gold">Location</span>
+                </h2>
+                <p class="text-muted-foreground text-lg max-w-2xl mx-auto">
+                    Ready to transform your business? We'd love to hear from you.
+                </p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12">
+                <div class="space-y-6 scroll-animate-left">
+                    <div class="glass-panel p-8 rounded-2xl gradient-border">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 rounded-xl gradient-gold flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="map-pin" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Our Office</h3>
+                                <p class="leading-relaxed">
+                                    Building 18, Level 5<br>
+                                    MICT Park, Hlaing Township<br>
+                                    Yangon, Myanmar
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel p-8 rounded-2xl gradient-border">
+                        <div class="flex items-start gap-5">
+                            <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-champagne to-gold-light flex items-center justify-center flex-shrink-0">
+                                <i data-lucide="phone" class="w-7 h-7 text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-semibold mb-2">Call Us</h3>
+                                <a href="tel:+959761769097" class="text-2xl font-semibold gradient-text-gold hover:opacity-80 transition-opacity">
+                                    +95 9761769097
+                                </a>
+                                <p class="text-muted-foreground text-sm mt-2">
+                                    Available Mon-Fri, 9:00 AM - 6:00 PM (MMT)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="glass-panel-light p-6 rounded-2xl gradient-border">
+                        <div class="flex items-center gap-3 mb-4">
+                            <i data-lucide="clock" class="w-5 h-5 text-primary"></i>
+                            <h4 class="font-semibold">Business Hours</h4>
+                        </div>
+                        <div class="space-y-2 text-sm">
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Monday - Friday</span>
+                                <span>9:00 AM - 6:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Saturday</span>
+                                <span>10:00 AM - 4:00 PM</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-muted-foreground">Sunday</span>
+                                <span class="opacity-50">Closed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative scroll-animate-right">
+                    <div class="glass-panel rounded-3xl overflow-hidden h-[500px] gradient-border">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1909.2556036371013!2d96.12691634116379!3d16.85058780000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30c1952af70c1461%3A0x173ad4c3427759e1!2sMICT%20Park%2C%20Building%2018!5e0!3m2!1sen!2smm!4v1768286013466!5m2!1sen!2smm"
+                            width="100%" height="100%" style="border:0;" allowfullscreen loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade" title="Mingalar Mon Office Location - Building 18, MICT Park">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="relative py-16 overflow-hidden">
+        <div class="absolute inset-0 bg-secondary dark:bg-charcoal"></div>
+        <div class="absolute top-0 left-0 w-full h-px bg-gradient-to-r from-transparent via-primary/30 to-transparent"></div>
+
+        <div class="relative z-10 container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="flex items-center gap-4">
+                    <img src="assets/migalar-mon-logo.png" alt="Mingalar Mon" class="w-12 h-12 object-contain">
+                    <div>
+                        <h3 class="text-xl font-semibold gradient-text-gold">Mingalar Mon</h3>
+                        <p class="text-muted-foreground text-sm">Technology for Local Excellence</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap justify-center gap-8">
+                    <a href="#home" class="text-muted-foreground hover:text-primary transition-colors text-sm">Home</a>
+                    <a href="#about" class="text-muted-foreground hover:text-primary transition-colors text-sm">About</a>
+                    <a href="#products" class="text-muted-foreground hover:text-primary transition-colors text-sm">Products</a>
+                    <a href="#contact" class="text-muted-foreground hover:text-primary transition-colors text-sm">Contact</a>
+                </div>
+
+                <div class="text-center md:text-right">
+                    <a href="tel:+959761769097" class="hover:text-primary transition-colors font-medium block mb-4">
+                        +95 9761769097
+                    </a>
+                    
+                    <!-- Social Media Icons -->
+                    <div class="flex items-center justify-center md:justify-end gap-4">
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full glass-panel-light flex items-center justify-center hover:bg-primary/10 transition-all duration-300 group" title="Facebook">
+                            <svg class="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://www.tiktok.com/@mingalarmon666" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full glass-panel-light flex items-center justify-center hover:bg-primary/10 transition-all duration-300 group" title="TikTok">
+                            <svg class="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full glass-panel-light flex items-center justify-center hover:bg-primary/10 transition-all duration-300 group" title="LinkedIn">
+                            <svg class="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full glass-panel-light flex items-center justify-center hover:bg-primary/10 transition-all duration-300 group" title="Instagram">
+                            <svg class="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12.315 2c2.43 0 2.784.013 3.808.06 1.064.049 1.791.218 2.427.465a4.902 4.902 0 011.772 1.153 4.902 4.902 0 011.153 1.772c.247.636.416 1.363.465 2.427.048 1.067.06 1.407.06 4.123v.08c0 2.643-.012 2.987-.06 4.043-.049 1.064-.218 1.791-.465 2.427a4.902 4.902 0 01-1.153 1.772 4.902 4.902 0 01-1.772 1.153c-.636.247-1.363.416-2.427.465-1.067.048-1.407.06-4.123.06h-.08c-2.643 0-2.987-.012-4.043-.06-1.064-.049-1.791-.218-2.427-.465a4.902 4.902 0 01-1.772-1.153 4.902 4.902 0 01-1.153-1.772c-.247-.636-.416-1.363-.465-2.427-.047-1.024-.06-1.379-.06-3.808v-.63c0-2.43.013-2.784.06-3.808.049-1.064.218-1.791.465-2.427a4.902 4.902 0 011.153-1.772A4.902 4.902 0 015.45 2.525c.636-.247 1.363-.416 2.427-.465C8.901 2.013 9.256 2 11.685 2h.63zm-.081 1.802h-.468c-2.456 0-2.784.011-3.807.058-.975.045-1.504.207-1.857.344-.467.182-.8.398-1.15.748-.35.35-.566.683-.748 1.15-.137.353-.3.882-.344 1.857-.047 1.023-.058 1.351-.058 3.807v.468c0 2.456.011 2.784.058 3.807.045.975.207 1.504.344 1.857.182.466.399.8.748 1.15.35.35.683.566 1.15.748.353.137.882.3 1.857.344 1.054.048 1.37.058 4.041.058h.08c2.597 0 2.917-.01 3.96-.058.976-.045 1.505-.207 1.858-.344.466-.182.8-.398 1.15-.748.35-.35.566-.683.748-1.15.137-.353.3-.882.344-1.857.048-1.055.058-1.37.058-4.041v-.08c0-2.597-.01-2.917-.058-3.96-.045-.976-.207-1.505-.344-1.858a3.097 3.097 0 00-.748-1.15 3.098 3.098 0 00-1.15-.748c-.353-.137-.882-.3-1.857-.344-1.023-.047-1.351-.058-3.807-.058zM12 6.865a5.135 5.135 0 110 10.27 5.135 5.135 0 010-10.27zm0 1.802a3.333 3.333 0 100 6.666 3.333 3.333 0 000-6.666zm5.338-3.205a1.2 1.2 0 110 2.4 1.2 1.2 0 010-2.4z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="h-px bg-border/30 my-10"></div>
+
+            <div class="text-center">
+                <p class="text-muted-foreground text-sm">
+                    © 2026 Mingalar Mon. All rights reserved.
+                </p>
+                <p class="text-muted-foreground/50 text-xs mt-2">
+                    Building smart, human-friendly technology for local businesses.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Load Scripts -->
+    <script>lucide.createIcons();</script>
+    
+    <!-- Supabase -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-client.js"></script>
+    
+    <script src="js/theme.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/vip-form.js"></script>
+    <script src="js/particles-config.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
